@@ -26,10 +26,11 @@ class DomesticChurchContentTests(unittest.TestCase):
         return load_domestic_church(self.file)
 
     def test_supplied_days_preserve_order_manual_breaks_and_approved_text(self):
-        self.assertEqual([day["data"] for day in self.days], ["2026-11-29", "2026-12-06", "2026-12-13",
+        self.assertEqual([day["data"] for day in self.days], ["2026-11-29", "2026-12-03", "2026-12-06", "2026-12-13",
                           "2026-12-20", "2026-12-27", "2027-01-03", "2027-01-10"])
         self.assertEqual([[card["tipo"] for card in day["cards"]] for day in self.days],
-                         [["capa", "passos", "oracao", "conversa"], ["capa", "oracao", "conversa"],
+                         [["capa", "passos", "oracao", "conversa"], ["capa", "passos", "oracao", "conversa"],
+                          ["capa", "oracao", "conversa"],
                           ["capa", "passos", "passos", "oracao", "conversa"],
                           ["capa", "passos", "oracao", "oracao", "oracao", "conversa"],
                           ["capa", "passos", "oracao", "conversa"],
@@ -37,7 +38,9 @@ class DomesticChurchContentTests(unittest.TestCase):
         self.assertEqual(self.days[0]["cards"][2]["falas"][0]["rubrica"],
                          "Leiam o Evangelho do dia, Mc 13,33-37.\nDepois, quem conduz reza:")
         self.assertIn("3º domingo", self.days[0]["cards"][1]["itens"][1])
-        self.assertEqual(self.days[1]["cards"][0]["obra"]["foco"], "50% 50%")
+        self.assertEqual(self.days[2]["cards"][0]["obra"]["foco"], "50% 50%")
+        self.assertEqual(self.days[1]["cards"][0]["titulo"], "A novena de Guadalupe em casa")
+        self.assertEqual(self.days[1]["cards"][0]["obra"]["foco"], "50% 35%")
         self.assertEqual(self.load(self.days), self.days)
         for day in self.days[:3]:
             self.assertEqual(set(day), DAY_FIELDS)
@@ -48,6 +51,11 @@ class DomesticChurchContentTests(unittest.TestCase):
     def test_non_sunday_duplicate_or_invalid_dates_are_rejected(self):
         days = deepcopy(self.days)
         days[0]["data"] = "2026-11-30"
+        with self.assertRaisesRegex(ValueError, "domingo"):
+            self.load(days)
+        # 3/12/2026 é a única edição fora do domingo aprovada (novena de Guadalupe).
+        days = deepcopy(self.days)
+        days[1]["data"] = "2026-12-04"
         with self.assertRaisesRegex(ValueError, "domingo"):
             self.load(days)
         days = deepcopy(self.days)

@@ -41,6 +41,43 @@
       pergunta: O que cada um pode fazer nesta semana para preparar a casa para Jesus?
       convite: Envie para quem vai acender a coroa com você.
 
+- data: 2026-12-03
+  # Edição extra, numa quinta: a novena de Guadalupe (3 a 11/12), aprovada pelo Jhonny em 3/12.
+  cor: roxo
+  cards:
+    - tipo: capa
+      titulo: A novena de Guadalupe em casa
+      apoio: Nove dias de oração, de 3 a 11 de dezembro
+      obra:
+        arquivo: obras/igreja-domestica/2026-12-03.jpg
+        credito: Nicolás Enríquez · A Virgem de Guadalupe com as quatro aparições · The Met
+        pagina: https://commons.wikimedia.org/wiki/File:The_Virgin_of_Guadalupe_with_the_Four_Apparitions_MET_DP356939.jpg
+        foco: 50% 35%
+    - tipo: passos
+      rotulo: Como tudo começou
+      titulo: Tepeyac, dezembro de 1531
+      itens:
+        - No monte Tepeyac, no México, Nossa Senhora apareceu a um indígena, São João Diego, e pediu que ali se construísse uma igreja.
+        - O bispo pediu um sinal. No dia 12, Maria mandou João Diego colher rosas no alto do monte, em pleno inverno.
+        - Diante do bispo, ele abriu a tilma para entregar as rosas, e a imagem de Maria estava estampada no tecido.
+      fonte: Nican Mopohua, relato do século XVI
+    - tipo: oracao
+      rotulo: Para rezar em família
+      titulo: Não estou eu aqui?
+      falas:
+        - rubrica: "De 3 a 11/12, diante de uma imagem de Maria, quem conduz reza:"
+        - oracao: >-
+            Santa Maria de Guadalupe, Mãe do verdadeiro Deus por quem se vive,
+            vós dissestes a São João Diego: “Não estou eu aqui, que sou tua
+            mãe?”. Olhai por esta casa e levai a Jesus o pedido que vos
+            confiamos. Amém.
+        - rubrica: "Rezem uma Ave-Maria e digam juntos:"
+        - aclamacao: Nossa Senhora de Guadalupe, rogai por nós!
+    - tipo: conversa
+      rotulo: Para conversar em família
+      pergunta: Que pedido a nossa família vai confiar a Maria nestes nove dias?
+      convite: Envie para quem vai rezar a novena com você.
+
 - data: 2026-12-06
   cor: roxo
   cards:

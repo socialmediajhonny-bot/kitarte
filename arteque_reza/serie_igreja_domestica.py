@@ -26,6 +26,7 @@ from .validacao import validate_kit, validate_pngs
 
 
 _NEW_ARTWORK_SIZES = {
+    'obras/igreja-domestica/2026-12-03.jpg': (2911, 3884),
     'obras/igreja-domestica/2026-12-20.jpg': (3054, 4000),
     'obras/igreja-domestica/2026-12-27.jpg': (3067, 4000),
 }
@@ -330,6 +331,7 @@ def generate(output: Path, content_path: Path, date_filter: str | None = None) -
             _merge(parts, destination)
             pdf_check = _pdf_check(destination, cards, measurements)
             record = {'modelo':'PostIgrejaDomestica', 'textos_aprovados_em':(
+                          '2026-12-03' if day['data']=='2026-12-03' else
                           '2026-11-23' if day['data'] in {'2027-01-03', '2027-01-10'} else
                           '2026-11-19' if day['data'] in {'2026-12-20', '2026-12-27'} else
                           '2026-11-12' if day['data']=='2026-12-13' else '2026-11-03'),

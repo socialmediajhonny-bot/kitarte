@@ -1,6 +1,6 @@
 # Igreja Doméstica
 
-`python gerar.py igreja-domestica --data 2027-01-10`
+`python gerar.py igreja-domestica --data 2026-12-03`
 
 ## Conteúdo e composição
 
@@ -50,6 +50,10 @@
 | 2026-11-29 | 2 | passos | titulo: 1; item_1: 2; item_2: 2; item_3: 2; item_4: 2; fonte: 1 | selo_texto_px: 128.5px; texto_assinatura_px: 128.5px; diferenca_centralizacao_px: 0px; rotulo_titulo_px: 48px; titulo_ornamento_px: 48px; ornamento_linha_item_1_px: 48px; linha_item_1_linha_item_2_px: 32px; linha_item_2_linha_item_3_px: 32px; linha_item_3_linha_item_4_px: 32px; linha_item_4_fonte_px: 32px |
 | 2026-11-29 | 3 | oracao | titulo: 1; fala_1: 2; fala_2: 4; fala_3: 1; fala_4: 1 | selo_texto_px: 103.5px; texto_assinatura_px: 103.5px; diferenca_centralizacao_px: 0px; rotulo_titulo_px: 48px; titulo_ornamento_px: 48px; ornamento_fala_1_px: 48px; fala_1_fala_2_px: 48px; fala_2_fala_3_px: 48px; fala_3_fala_4_px: 48px |
 | 2026-11-29 | 4 | conversa | pergunta: 2; convite: 1 | selo_texto_px: 353.5px; texto_assinatura_px: 353.5px; diferenca_centralizacao_px: 0px; rotulo_pergunta_px: 48px; pergunta_ornamento_px: 48px; ornamento_convite_px: 48px |
+| 2026-12-03 | 1 | capa | credito: 1; titulo: 1; apoio: 1 | selo_nicho_px: 32px; nicho_credito_px: 32px; credito_titulo_px: 48px; titulo_apoio_px: 32px; apoio_assinatura_px: 116px |
+| 2026-12-03 | 2 | passos | titulo: 1; item_1: 3; item_2: 3; item_3: 3; fonte: 1 | selo_texto_px: 119.5px; texto_assinatura_px: 119.5px; diferenca_centralizacao_px: 0px; rotulo_titulo_px: 48px; titulo_ornamento_px: 48px; ornamento_linha_item_1_px: 48px; linha_item_1_linha_item_2_px: 32px; linha_item_2_linha_item_3_px: 32px; linha_item_3_fonte_px: 32px |
+| 2026-12-03 | 3 | oracao | titulo: 1; fala_1: 2; fala_2: 5; fala_3: 1; fala_4: 1 | selo_texto_px: 72.5px; texto_assinatura_px: 72.5px; diferenca_centralizacao_px: 0px; rotulo_titulo_px: 48px; titulo_ornamento_px: 48px; ornamento_fala_1_px: 48px; fala_1_fala_2_px: 48px; fala_2_fala_3_px: 48px; fala_3_fala_4_px: 48px |
+| 2026-12-03 | 4 | conversa | pergunta: 2; convite: 1 | selo_texto_px: 353.5px; texto_assinatura_px: 353.5px; diferenca_centralizacao_px: 0px; rotulo_pergunta_px: 48px; pergunta_ornamento_px: 48px; ornamento_convite_px: 48px |
 | 2026-12-06 | 1 | capa | credito: 1; titulo: 1; apoio: 1 | selo_nicho_px: 32px; nicho_credito_px: 32px; credito_titulo_px: 48px; titulo_apoio_px: 32px; apoio_assinatura_px: 116px |
 | 2026-12-06 | 2 | oracao | titulo: 1; fala_1: 2; fala_2: 4; fala_3: 1; fala_4: 1 | selo_texto_px: 103.5px; texto_assinatura_px: 103.5px; diferenca_centralizacao_px: 0px; rotulo_titulo_px: 48px; titulo_ornamento_px: 48px; ornamento_fala_1_px: 48px; fala_1_fala_2_px: 48px; fala_2_fala_3_px: 48px; fala_3_fala_4_px: 48px |
 | 2026-12-06 | 3 | conversa | pergunta: 2; convite: 1 | selo_texto_px: 353.5px; texto_assinatura_px: 353.5px; diferenca_centralizacao_px: 0px; rotulo_pergunta_px: 48px; pergunta_ornamento_px: 48px; ornamento_convite_px: 48px |
@@ -79,6 +83,8 @@
 
 ## Diferenças da tabela prevista
 
+- 2026-12-03, card 2: item_1: 3 linhas; previsto 2; item_2: 3 linhas; previsto 2; item_3: 3 linhas; previsto 2; item_4: ausente linhas; previsto 2; selo_texto_px: 119.5px; previsto 128.5px; texto_assinatura_px: 119.5px; previsto 128.5px
+- 2026-12-03, card 3: fala_2: 5 linhas; previsto 4; selo_texto_px: 72.5px; previsto 103.5px; texto_assinatura_px: 72.5px; previsto 103.5px
 - 2027-01-03, card 2: item_4: 3 linhas; previsto 2; selo_texto_px: 103.5px; previsto 128.5px; texto_assinatura_px: 103.5px; previsto 128.5px
 - 2027-01-03, card 3: fala_2: 2 linhas; previsto 4; selo_texto_px: 133.5px; previsto 103.5px; texto_assinatura_px: 133.5px; previsto 103.5px
 - 2027-01-10, card 2: item_1: 1 linhas; previsto 2; selo_texto_px: 153.5px; previsto 128.5px; texto_assinatura_px: 153.5px; previsto 128.5px
@@ -94,6 +100,14 @@ Obra real local, sem novo download. Recorte gerado com a pintura inteira e o con
 Foco `50% 40%`, zoom `1.0`; janela original x=0, y=247.893, largura=3096, altura=3619.27 px.
 
 Obra real local, conferida na capa e no recorte: o rosto de São José, o rosto do Menino Jesus e a chama da vela ficam inteiros dentro do arco com foco 50% 40% e zoom 1. O recorte retira parte do fundo superior e da base da tela, preservando o trabalho de carpintaria e a luz entre as figuras. Não há margem fotográfica visível; o enquadramento do YAML foi mantido. Nenhum ajuste de foco ou zoom é necessário para preservar os rostos e a vela.
+### 2026-12-03
+
+Nicolás Enríquez · A Virgem de Guadalupe com as quatro aparições · The Met — https://commons.wikimedia.org/wiki/File:The_Virgin_of_Guadalupe_with_the_Four_Apparitions_MET_DP356939.jpg
+
+Obra real local, sem novo download. Recorte gerado com a pintura inteira e o contorno da janela do arco.
+Foco `50% 35%`, zoom `1.0`; janela original x=0, y=168.35, largura=2911, altura=3403 px.
+
+Capa e recorte finais conferidos com foco 50% 35% e zoom 1. Nossa Senhora de Guadalupe fica inteira dentro do arco, da coroa ao anjo que sustenta a lua, com o manto estrelado e as mãos postas. As quatro aparições aparecem nos cantos: as duas de cima cortadas pela curva do arco e as duas de baixo quase inteiras, com São João Diego ajoelhado à esquerda e abrindo a tilma diante do bispo à direita. A inscrição da base aparece em parte. Não há margem fotográfica visível.
 ### 2026-12-06
 
 Ateliê de Georges de La Tour · A educação da Virgem · The Frick Collection — https://collections.frick.org/objects/214/the-education-of-the-virgin
@@ -145,6 +159,8 @@ Capa e recorte finais conferidos com foco 50% 40% e zoom 1.1. Cristo, São João
 
 ## Avisos e pendências
 
+- 2026-12-03, card 2: item_1: 3 linhas; previsto 2; item_2: 3 linhas; previsto 2; item_3: 3 linhas; previsto 2; item_4: ausente linhas; previsto 2; selo_texto_px: 119.5px; previsto 128.5px; texto_assinatura_px: 119.5px; previsto 128.5px
+- 2026-12-03, card 3: fala_2: 5 linhas; previsto 4; selo_texto_px: 72.5px; previsto 103.5px; texto_assinatura_px: 72.5px; previsto 103.5px
 - 2027-01-03, card 2: item_4: 3 linhas; previsto 2; selo_texto_px: 103.5px; previsto 128.5px; texto_assinatura_px: 103.5px; previsto 128.5px
 - 2027-01-03, card 3: fala_2: 2 linhas; previsto 4; selo_texto_px: 133.5px; previsto 103.5px; texto_assinatura_px: 133.5px; previsto 103.5px
 - 2027-01-10, card 2: item_1: 1 linhas; previsto 2; selo_texto_px: 153.5px; previsto 128.5px; texto_assinatura_px: 153.5px; previsto 128.5px
@@ -180,6 +196,13 @@ saida/igreja-domestica/
   2026-11-29/ficha.json
   2026-11-29/igreja-domestica-2026-11-29.pdf
   2026-11-29/recorte.png
+  2026-12-03/card-1.png
+  2026-12-03/card-2.png
+  2026-12-03/card-3.png
+  2026-12-03/card-4.png
+  2026-12-03/ficha.json
+  2026-12-03/igreja-domestica-2026-12-03.pdf
+  2026-12-03/recorte.png
   2026-12-06/card-1.png
   2026-12-06/card-2.png
   2026-12-06/card-3.png

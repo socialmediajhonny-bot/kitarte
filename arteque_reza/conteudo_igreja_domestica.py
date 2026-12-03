@@ -19,6 +19,8 @@ CARD_REQUIRED_FIELDS = {
 CARD_FIELDS = {kind: fields | ({"origem"} if kind == "oracao" else set())
                for kind, fields in CARD_REQUIRED_FIELDS.items()}
 SPEECH_FIELDS = {"rubrica", "oracao", "aclamacao"}
+# Edições extras, fora do domingo, aprovadas pela página (3/12/2026: novena de Guadalupe).
+EXTRA_DATES = {"2026-12-03"}
 
 
 def _card(value: object, context: str) -> dict:
@@ -78,7 +80,7 @@ def load_domestic_church(path: Path | str) -> list[dict]:
         if context in dates:
             raise ValueError(f"{context}: data repetida no conteúdo.")
         dates.add(context)
-        if day.weekday() != 6:
+        if day.weekday() != 6 and context not in EXTRA_DATES:
             raise ValueError(f"{context}: Igreja Doméstica exige data de domingo.")
         color_token(item["cor"])
         cards = item["cards"]
